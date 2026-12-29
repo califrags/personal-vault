@@ -1,0 +1,5 @@
+:root{color-scheme:light dark}
+body{max-width:640px;margin:0 auto;padding:48px 20px 64px;font:17px/1.6 "Avenir Next",Avenir,"Segoe UI",Roboto,sans-serif;color:light-dark(#23272a,#e8eeeb);background:light-dark(#fff,#14201c)}
+h1{font-size:32px;line-height:1.2;margin:0 0 12px;color:light-dark(#1f4b3f,#8fcbb6)}h2{font-size:20px;margin:32px 0 6px}
+p,ul{margin:0 0 12px}ul{padding-left:22px}a{color:light-dark(#2c5f8a,#8fc0e8)}
+nav{margin:0 0 36px;display:flex;flex-wrap:wrap;gap:4px 20px}.small{font-size:15px;color:light-dark(#56605b,#a5b3ac)}
